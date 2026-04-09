@@ -16,6 +16,13 @@ Current state:
 - Response sanitization is wired in but currently pass-through
 - Streaming responses are not implemented yet
 
+## Documentation
+
+- [Roadmap](docs/ROADMAP.md) — phased priorities and principles
+- [Architecture](docs/ARCHITECTURE.md) — how the proxy is structured and how requests flow
+
+Use issues for concrete tasks and milestones.
+
 ## Requirements
 
 - Rust (stable toolchain)
